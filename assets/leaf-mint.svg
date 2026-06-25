@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 130" width="110" height="130">
+  <defs>
+    <linearGradient id="mLeaf" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9cd85a"/>
+      <stop offset="100%" stop-color="#3f8f2f"/>
+    </linearGradient>
+  </defs>
+  <path d="M55,8 C92,32 92,96 55,122 C18,96 18,32 55,8 Z" fill="url(#mLeaf)"/>
+  <path d="M55,14 L55,118" stroke="#2f7322" stroke-width="2.4" fill="none" opacity=".7"/>
+  <g stroke="#2f7322" stroke-width="1.6" fill="none" opacity=".55">
+    <path d="M55,34 C44,40 38,46 34,56"/>
+    <path d="M55,34 C66,40 72,46 76,56"/>
+    <path d="M55,56 C43,62 37,70 33,82"/>
+    <path d="M55,56 C67,62 73,70 77,82"/>
+    <path d="M55,80 C45,86 40,92 37,102"/>
+    <path d="M55,80 C65,86 70,92 73,102"/>
+  </g>
+  <path d="M48,30 C60,40 60,80 50,104 C40,80 40,44 48,30 Z" fill="#ffffff" opacity=".12"/>
+</svg>

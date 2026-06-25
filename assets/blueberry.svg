@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <radialGradient id="bBerry" cx="38%" cy="32%" r="75%">
+      <stop offset="0%" stop-color="#8aa0e6"/>
+      <stop offset="45%" stop-color="#42579f"/>
+      <stop offset="100%" stop-color="#212c5e"/>
+    </radialGradient>
+  </defs>
+  <!-- back berry -->
+  <circle cx="80" cy="52" r="26" fill="url(#bBerry)"/>
+  <g transform="translate(80,52)" fill="#1b2450">
+    <path d="M0,-9 L3,-3 L9,-3 L4,1 L6,7 L0,3 L-6,7 L-4,1 L-9,-3 L-3,-3 Z" opacity=".8"/>
+  </g>
+  <ellipse cx="72" cy="42" rx="7" ry="5" fill="#fff" opacity=".25"/>
+  <!-- bottom berry -->
+  <circle cx="68" cy="86" r="23" fill="url(#bBerry)"/>
+  <g transform="translate(68,86)" fill="#1b2450">
+    <path d="M0,-8 L2.6,-2.6 L8,-2.6 L3.6,1 L5.4,6 L0,2.6 L-5.4,6 L-3.6,1 L-8,-2.6 L-2.6,-2.6 Z" opacity=".8"/>
+  </g>
+  <ellipse cx="61" cy="78" rx="6" ry="4" fill="#fff" opacity=".25"/>
+  <!-- front berry -->
+  <circle cx="44" cy="62" r="30" fill="url(#bBerry)"/>
+  <g transform="translate(44,62)" fill="#1b2450">
+    <path d="M0,-10 L3.3,-3.3 L10,-3.3 L4.5,1 L6.5,8 L0,3.3 L-6.5,8 L-4.5,1 L-10,-3.3 L-3.3,-3.3 Z" opacity=".85"/>
+  </g>
+  <ellipse cx="34" cy="50" rx="9" ry="6" fill="#fff" opacity=".28"/>
+</svg>

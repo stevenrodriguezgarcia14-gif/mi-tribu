@@ -1,0 +1,66 @@
+# ===========================================================
+# Configuración del panel de administración (Decap CMS)
+# El dueño edita el menú y sube fotos; se guarda en el repo.
+# Requiere hosting en Netlify con Identity + Git Gateway activos
+# (ver instrucciones en el README).
+# ===========================================================
+backend:
+  name: git-gateway
+  branch: main
+
+# Carpeta donde se guardan las fotos que suban desde el panel
+media_folder: "assets"
+public_folder: "assets"
+
+locale: "es"
+
+collections:
+  - name: "contenido"
+    label: "Contenido"
+    files:
+      - name: "menu"
+        label: "🥤 Menú de batidos"
+        file: "data/menu.json"
+        format: "json"
+        description: "Agregá, editá o quitá batidos y categorías. Podés subir una foto por producto."
+        fields:
+          - label: "Categorías"
+            name: "categorias"
+            widget: "list"
+            label_singular: "Categoría"
+            summary: "{{fields.cat}}"
+            fields:
+              - { label: "Nombre de la categoría", name: "cat", widget: "string" }
+              - { label: "Color", name: "color", widget: "color", default: "#7cae34" }
+
+              - label: "Tamaños de la categoría"
+                name: "sizes"
+                widget: "list"
+                required: false
+                hint: "Tamaños que comparten todos los productos (ej: Grande / Mediano). Dejalo vacío si cada producto tiene su propio precio."
+                label_singular: "Tamaño"
+                summary: "{{fields.l}} — {{fields.p}}"
+                fields:
+                  - { label: "Tamaño", name: "l", widget: "string" }
+                  - { label: "Precio", name: "p", widget: "string", hint: "Ej: ₡1.700" }
+
+              - label: "Productos"
+                name: "items"
+                widget: "list"
+                label_singular: "Producto"
+                summary: "{{fields.n}}"
+                fields:
+                  - { label: "Nombre", name: "n", widget: "string" }
+                  - { label: "Descripción", name: "d", widget: "string", required: false }
+                  - { label: "Foto del producto", name: "img", widget: "image", required: false, hint: "Opcional. Si no subís foto, se usa una ilustración automática." }
+                  - { label: "Precio único", name: "p", widget: "string", required: false, hint: "Solo si este producto NO usa los tamaños de la categoría. Ej: ₡1.200" }
+                  - label: "Tamaños propios"
+                    name: "sizes"
+                    widget: "list"
+                    required: false
+                    hint: "Solo si este producto tiene tamaños distintos a los de la categoría."
+                    label_singular: "Tamaño"
+                    summary: "{{fields.l}} — {{fields.p}}"
+                    fields:
+                      - { label: "Tamaño", name: "l", widget: "string" }
+                      - { label: "Precio", name: "p", widget: "string" }

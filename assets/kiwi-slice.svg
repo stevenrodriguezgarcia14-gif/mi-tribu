@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <radialGradient id="kFlesh" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#e7f3b6"/>
+      <stop offset="55%" stop-color="#b7da5f"/>
+      <stop offset="100%" stop-color="#7cae34"/>
+    </radialGradient>
+    <ellipse id="ks" cx="60" cy="28" rx="1.7" ry="3.1" fill="#2c2c2c"/>
+    <ellipse id="ks2" cx="60" cy="40" rx="1.5" ry="2.7" fill="#2c2c2c"/>
+    <line id="kst" x1="60" y1="47" x2="60" y2="15" stroke="#f4f9da" stroke-width="1.3" opacity=".55" stroke-linecap="round"/>
+  </defs>
+  <circle cx="60" cy="60" r="58" fill="#7a4f28"/>
+  <circle cx="60" cy="60" r="54" fill="#9c6c39"/>
+  <circle cx="60" cy="60" r="51" fill="url(#kFlesh)"/>
+  <g>
+    <use href="#kst" transform="rotate(0 60 60)"/><use href="#kst" transform="rotate(30 60 60)"/>
+    <use href="#kst" transform="rotate(60 60 60)"/><use href="#kst" transform="rotate(90 60 60)"/>
+    <use href="#kst" transform="rotate(120 60 60)"/><use href="#kst" transform="rotate(150 60 60)"/>
+    <use href="#kst" transform="rotate(180 60 60)"/><use href="#kst" transform="rotate(210 60 60)"/>
+    <use href="#kst" transform="rotate(240 60 60)"/><use href="#kst" transform="rotate(270 60 60)"/>
+    <use href="#kst" transform="rotate(300 60 60)"/><use href="#kst" transform="rotate(330 60 60)"/>
+  </g>
+  <g>
+    <use href="#ks" transform="rotate(0 60 60)"/><use href="#ks" transform="rotate(18 60 60)"/>
+    <use href="#ks" transform="rotate(36 60 60)"/><use href="#ks" transform="rotate(54 60 60)"/>
+    <use href="#ks" transform="rotate(72 60 60)"/><use href="#ks" transform="rotate(90 60 60)"/>
+    <use href="#ks" transform="rotate(108 60 60)"/><use href="#ks" transform="rotate(126 60 60)"/>
+    <use href="#ks" transform="rotate(144 60 60)"/><use href="#ks" transform="rotate(162 60 60)"/>
+    <use href="#ks" transform="rotate(180 60 60)"/><use href="#ks" transform="rotate(198 60 60)"/>
+    <use href="#ks" transform="rotate(216 60 60)"/><use href="#ks" transform="rotate(234 60 60)"/>
+    <use href="#ks" transform="rotate(252 60 60)"/><use href="#ks" transform="rotate(270 60 60)"/>
+    <use href="#ks" transform="rotate(288 60 60)"/><use href="#ks" transform="rotate(306 60 60)"/>
+    <use href="#ks" transform="rotate(324 60 60)"/><use href="#ks" transform="rotate(342 60 60)"/>
+  </g>
+  <g>
+    <use href="#ks2" transform="rotate(0 60 60)"/><use href="#ks2" transform="rotate(30 60 60)"/>
+    <use href="#ks2" transform="rotate(60 60 60)"/><use href="#ks2" transform="rotate(90 60 60)"/>
+    <use href="#ks2" transform="rotate(120 60 60)"/><use href="#ks2" transform="rotate(150 60 60)"/>
+    <use href="#ks2" transform="rotate(180 60 60)"/><use href="#ks2" transform="rotate(210 60 60)"/>
+    <use href="#ks2" transform="rotate(240 60 60)"/><use href="#ks2" transform="rotate(270 60 60)"/>
+    <use href="#ks2" transform="rotate(300 60 60)"/><use href="#ks2" transform="rotate(330 60 60)"/>
+  </g>
+  <circle cx="60" cy="60" r="9" fill="#eef6d0"/>
+  <circle cx="55" cy="54" r="10" fill="#ffffff" opacity=".18"/>
+</svg>

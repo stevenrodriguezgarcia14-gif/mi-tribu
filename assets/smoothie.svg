@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 320" width="240" height="320">
+  <defs>
+    <linearGradient id="drink" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff9fb0"/>
+      <stop offset="38%" stop-color="#f5557a"/>
+      <stop offset="72%" stop-color="#e23b6b"/>
+      <stop offset="100%" stop-color="#b51e57"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity=".55"/>
+      <stop offset="22%" stop-color="#ffffff" stop-opacity=".10"/>
+      <stop offset="80%" stop-color="#ffffff" stop-opacity=".04"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity=".30"/>
+    </linearGradient>
+    <linearGradient id="straw" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff8a5c"/>
+      <stop offset="1" stop-color="#f4632e"/>
+    </linearGradient>
+    <radialGradient id="dome" cx="42%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#ffc2cd"/>
+      <stop offset="100%" stop-color="#f5779a"/>
+    </radialGradient>
+    <clipPath id="cup">
+      <path d="M68,92 L172,92 L156,300 C155,309 147,312 140,312 L100,312 C93,312 85,309 84,300 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- straw -->
+  <g transform="rotate(12 150 60)">
+    <rect x="150" y="34" width="13" height="150" rx="6.5" fill="url(#straw)"/>
+    <rect x="150" y="34" width="5" height="150" rx="2.5" fill="#ffffff" opacity=".35"/>
+  </g>
+
+  <!-- glass body -->
+  <path d="M68,92 L172,92 L156,300 C155,309 147,312 140,312 L100,312 C93,312 85,309 84,300 Z" fill="#ffffff" opacity=".18"/>
+
+  <!-- drink -->
+  <g clip-path="url(#cup)">
+    <rect x="60" y="120" width="124" height="200" fill="url(#drink)"/>
+    <!-- layer bands -->
+    <rect x="60" y="120" width="124" height="40" fill="#ffb0c0" opacity=".45"/>
+    <rect x="60" y="200" width="124" height="30" fill="#9b1f55" opacity=".30"/>
+    <!-- little seeds in drink -->
+    <g fill="#7a1238" opacity=".55">
+      <circle cx="96" cy="180" r="2.4"/><circle cx="120" cy="200" r="2"/>
+      <circle cx="138" cy="170" r="2.2"/><circle cx="108" cy="232" r="2"/>
+      <circle cx="128" cy="250" r="2.3"/><circle cx="92" cy="214" r="1.8"/>
+    </g>
+  </g>
+
+  <!-- smoothie dome (top surface) -->
+  <path d="M70,98 C70,76 170,76 170,98 C170,112 70,112 70,98 Z" fill="url(#dome)"/>
+  <ellipse cx="120" cy="96" rx="50" ry="9" fill="#ffd0da" opacity=".7"/>
+
+  <!-- garnish: strawberry slice on rim -->
+  <g transform="translate(92,82) scale(.9)">
+    <path d="M0,18 C-14,14 -16,2 -10,-8 C-4,-16 8,-18 16,-12 C22,-6 22,6 14,14 C9,18 4,19 0,18 Z" fill="#ef3b5b"/>
+    <path d="M0,15 C-11,11 -12,2 -8,-6 C-3,-12 6,-14 13,-9 C18,-4 17,5 11,11 C7,14 3,16 0,15 Z" fill="#ff7d93"/>
+    <g fill="#fff3df">
+      <ellipse cx="-4" cy="2" rx="1.4" ry="2.4"/><ellipse cx="5" cy="-2" rx="1.4" ry="2.4"/>
+      <ellipse cx="6" cy="7" rx="1.4" ry="2.4"/><ellipse cx="-1" cy="9" rx="1.4" ry="2.4"/>
+    </g>
+  </g>
+  <!-- mint leaf garnish -->
+  <g transform="translate(140,74) rotate(20)">
+    <path d="M0,0 C12,6 12,24 0,32 C-12,24 -12,6 0,0 Z" fill="#5aa83a"/>
+    <path d="M0,3 L0,29" stroke="#3a7a26" stroke-width="1.4"/>
+  </g>
+
+  <!-- glass shine overlay -->
+  <path d="M68,92 L172,92 L156,300 C155,309 147,312 140,312 L100,312 C93,312 85,309 84,300 Z" fill="url(#glass)"/>
+  <rect x="80" y="120" width="9" height="160" rx="4.5" fill="#ffffff" opacity=".30"/>
+  <!-- rim -->
+  <path d="M68,92 L172,92" stroke="#ffffff" stroke-width="3" opacity=".6" stroke-linecap="round"/>
+</svg>

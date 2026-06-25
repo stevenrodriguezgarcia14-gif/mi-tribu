@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="es-CR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#1f5d3f" />
+
+  <!-- SEO básico -->
+  <title>Tribu | Batidos naturales & ensaladas de fruta · Costa Rica</title>
+  <meta name="description" content="Tribu — batidos naturales y ensaladas de fruta en Costa Rica. Familia, unión, pasión y trabajo duro. Energía real con fruta fresca. Pedí por WhatsApp." />
+  <meta name="author" content="Tribu" />
+
+  <!-- Open Graph (compartir en redes) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Tribu | Batidos naturales & ensaladas de fruta" />
+  <meta property="og:description" content="Batidos naturales y ensaladas de fruta en Costa Rica. Familia, unión, pasión y trabajo duro." />
+  <meta property="og:locale" content="es_CR" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="mitribulogo.jpg" />
+</head>
+<body>
+
+  <!-- ============ HEADER / NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#inicio" class="nav__logo" aria-label="Tribu inicio">
+        <img src="mitribulogo.jpg" alt="Tribu — batidos naturales" class="nav__logo-img" />
+      </a>
+
+      <nav class="nav__links" id="navLinks" aria-label="Navegación principal">
+        <a href="#menu">Batidos</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#vibra">La Vibra</a>
+        <a href="#galeria">Galería</a>
+        <a href="#contacto">Contacto</a>
+        <a href="#contacto" class="btn btn--sm btn--primary nav__cta">Pedí ahora</a>
+      </nav>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="inicio">
+    <!-- blobs de color suaves (parallax) -->
+    <div class="hero__blobs" aria-hidden="true">
+      <span class="blob blob--red" data-depth="14"></span>
+      <span class="blob blob--orange" data-depth="22"></span>
+      <span class="blob blob--yellow" data-depth="10"></span>
+      <span class="blob blob--green" data-depth="18"></span>
+    </div>
+
+    <div class="container hero__inner">
+      <!-- Copy -->
+      <div class="hero__copy">
+        <p class="hero__eyebrow reveal">Batidos naturales · Costa Rica 🇨🇷</p>
+        <h1 class="hero__title reveal">
+          Energía real para<br /><span class="hero__title-accent">tu tribu</span>.
+        </h1>
+        <p class="hero__values reveal">Porque somos <strong>familia, unión, pasión y trabajo duro</strong>.</p>
+        <p class="hero__lead reveal">
+          Batidos hechos con fruta fresca e ingredientes locales.
+          Sabor que se siente bien — para entrenar, trabajar o simplemente vivir mejor.
+        </p>
+
+        <!-- Ticker de sabores (interactivo) -->
+        <div class="hero__ticker reveal" aria-live="polite">
+          <span class="hero__ticker-label">Hoy se antoja</span>
+          <span class="hero__ticker-word" id="flavorWord">Mango · Fresa · Piña</span>
+        </div>
+
+        <div class="hero__actions reveal">
+          <a href="#contacto" class="btn btn--primary btn--lg">Pedí por WhatsApp</a>
+          <a href="#menu" class="btn btn--ghost btn--lg">Ver el menú</a>
+        </div>
+        <div class="hero__badges reveal" aria-label="Promesas de marca">
+          <span>🌱 100% natural</span>
+          <span>⚡ Energía limpia</span>
+          <span>📍 Hecho en CR</span>
+        </div>
+      </div>
+
+      <!-- Visual interactivo: vaso de batido + frutas ilustradas -->
+      <div class="hero__visual reveal" aria-hidden="true">
+        <div class="hero__glow" data-depth="6"></div>
+        <div class="hero__disc" data-depth="14"></div>
+        <img class="hero__glass" src="assets/smoothie.svg" alt="" data-depth="22" />
+        <div class="hero__fruits" data-depth="44">
+          <img class="float-fruit" style="top:-2%;left:4%;width:88px;--d:0s" src="assets/strawberry.svg" alt="" />
+          <img class="float-fruit" style="top:-4%;right:8%;width:84px;--d:.8s" src="assets/orange-slice.svg" alt="" />
+          <img class="float-fruit" style="bottom:6%;left:-4%;width:78px;--d:1.4s" src="assets/kiwi-slice.svg" alt="" />
+          <img class="float-fruit" style="bottom:-2%;right:2%;width:80px;--d:.4s" src="assets/blueberry.svg" alt="" />
+          <img class="float-fruit" style="top:40%;right:-6%;width:96px;--d:1.1s" src="assets/banana.svg" alt="" />
+          <img class="float-fruit" style="top:34%;left:-7%;width:58px;--d:1.7s" src="assets/leaf-mint.svg" alt="" />
+        </div>
+      </div>
+    </div>
+
+    <a href="#nosotros" class="hero__scroll" aria-label="Bajar">↓</a>
+  </section>
+
+  <!-- ============ MENÚ / PRODUCTOS ============ -->
+  <section class="section section--soft" id="menu">
+    <div class="container">
+      <div class="section__head reveal">
+        <p class="eyebrow">Menú</p>
+        <h2 class="section__title">Nuestros batidos</h2>
+        <p class="section__sub">Todo el menú dividido por categorías, como en la tienda. Tocá “Pedir” en cualquiera y te abrimos WhatsApp con ese batido listo.</p>
+      </div>
+
+      <!-- Menú completo: se genera desde el array MENU en script.js (ver mantenimiento) -->
+      <div class="menu-root" id="menuRoot"></div>
+
+      <div class="menu__cta reveal">
+        <a href="#contacto" class="btn btn--primary btn--lg">Pedí tu batido por WhatsApp 💬</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ NOSOTROS ============ -->
+  <section class="section" id="nosotros">
+    <div class="container about">
+      <div class="about__media reveal">
+        <div class="about__photo about__photo--1"></div>
+        <div class="about__photo about__photo--2"></div>
+        <div class="about__sticker">Buena vibra ✨</div>
+      </div>
+      <div class="about__content reveal">
+        <p class="eyebrow">Quiénes somos</p>
+        <h2 class="section__title">Más que bebidas, una tribu.</h2>
+        <p class="about__text">
+          Somos <strong>familia, unión, pasión y trabajo duro</strong>. Con esa filosofía
+          nació <strong>Tribu</strong>: mezclamos fruta fresca e ingredientes ticos para
+          crear batidos que te dan energía de verdad y te hacen sentir parte de algo más grande.
+        </p>
+        <ul class="about__list">
+          <li><span>👨‍👩‍👧‍👦</span> Familia y unión en cada batido</li>
+          <li><span>🔥</span> Pasión y trabajo duro, sin atajos</li>
+          <li><span>🍓</span> Fruta fresca, sin azúcares de relleno</li>
+        </ul>
+        <a href="#menu" class="btn btn--primary">Ver los batidos</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ LA VIBRA MI TRIBU (reemplaza Eventos) ============ -->
+  <section class="section section--soft" id="vibra">
+    <div class="container">
+      <div class="section__head section__head--center reveal" style="margin-inline:auto;text-align:center">
+        <p class="eyebrow">La vibra Mi Tribu</p>
+        <h2 class="section__title">Cómo lo vivimos</h2>
+        <p class="section__sub">Más que un batido: una experiencia simple, fresca y cercana.</p>
+      </div>
+
+      <div class="vibra-grid">
+        <article class="vibra-card reveal">
+          <span class="vibra-card__icon">🍓</span>
+          <h3>Fruta fresca</h3>
+          <p>Fruta fresca en cada batido, seleccionada para que sepa de verdad.</p>
+        </article>
+        <article class="vibra-card reveal">
+          <span class="vibra-card__icon">⏱️</span>
+          <h3>Hecho al momento</h3>
+          <p>Tu batido se prepara cuando lo pedís, no antes. Fresco siempre.</p>
+        </article>
+        <article class="vibra-card reveal">
+          <span class="vibra-card__icon">💬</span>
+          <h3>Pedí por WhatsApp</h3>
+          <p>Escribinos y coordinamos tu pedido al instante, sin filas.</p>
+        </article>
+        <article class="vibra-card reveal">
+          <span class="vibra-card__icon">💚</span>
+          <h3>Familia y buena vibra</h3>
+          <p>Atención cercana, como en casa. Acá sos parte de la tribu.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GALERÍA (estilo Instagram, contenido real) ============ -->
+  <section class="section" id="galeria">
+    <div class="container">
+      <div class="section__head section__head--center reveal" style="margin-inline:auto;text-align:center">
+        <p class="eyebrow">Galería</p>
+        <h2 class="section__title">@mitribu2 en acción</h2>
+        <p class="section__sub">Contenido real de nuestro Instagram. Seguinos para no perderte nada.</p>
+      </div>
+
+      <div class="ig reveal">
+        <div class="ig__header">
+          <img class="ig__avatar" src="mitribulogo.jpg" alt="Mi Tribu" />
+          <div class="ig__meta">
+            <strong>mitribu2</strong>
+            <span>Batidos naturales · Costa Rica 🇨🇷</span>
+          </div>
+          <a class="btn btn--sm btn--primary ig__follow" href="https://www.instagram.com/mitribu2/" target="_blank" rel="noopener">Seguir</a>
+        </div>
+
+        <div class="ig__grid">
+          <a class="ig__item" href="https://www.instagram.com/mitribu2/" target="_blank" rel="noopener">
+            <img src="479548012_18052120313169797_601155050498524604_n.jpg" alt="Batidos con yogurt-helado" loading="lazy" />
+            <span class="ig__overlay">🤍 Ver en Instagram</span>
+          </a>
+          <a class="ig__item" href="https://www.instagram.com/mitribu2/" target="_blank" rel="noopener">
+            <img src="480538912_18052177922169797_2424368377669096843_n.jpg" alt="Batidos funcionales" loading="lazy" />
+            <span class="ig__overlay">🤍 Ver en Instagram</span>
+          </a>
+          <a class="ig__item" href="https://www.instagram.com/mitribu2/" target="_blank" rel="noopener">
+            <img src="480508646_18052120289169797_7131745920281165316_n.jpg" alt="Batidos en agua" loading="lazy" />
+            <span class="ig__overlay">🤍 Ver en Instagram</span>
+          </a>
+          <a class="ig__item" href="https://www.instagram.com/mitribu2/" target="_blank" rel="noopener">
+            <img src="479972116_18052120304169797_5886876262483657754_n.jpg" alt="Milkshakes y choco shakes" loading="lazy" />
+            <span class="ig__overlay">🤍 Ver en Instagram</span>
+          </a>
+          <a class="ig__item" href="https://www.instagram.com/mitribu2/" target="_blank" rel="noopener">
+            <img src="479924344_18052177934169797_4966833520063390678_n.jpg" alt="Ensalada de frutas, jugo de naranja y promo" loading="lazy" />
+            <span class="ig__overlay">🤍 Ver en Instagram</span>
+          </a>
+          <a class="ig__item ig__item--cta" href="https://www.instagram.com/mitribu2/" target="_blank" rel="noopener">
+            <span>＋<br />Seguinos<br />@mitribu2</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACTO ============ -->
+  <section class="section" id="contacto">
+    <div class="container contact">
+      <div class="contact__intro reveal">
+        <p class="eyebrow">Contacto</p>
+        <h2 class="section__title">Pedí o escribinos</h2>
+        <p class="section__sub">Hacé tu pedido directo por WhatsApp o pasá a visitarnos.</p>
+
+        <div class="contact__channels">
+          <a class="channel channel--wa" href="https://wa.me/50688544807?text=¡Hola%20Tribu!%20Quiero%20hacer%20un%20pedido%20🌿" target="_blank" rel="noopener">
+            <span class="channel__icon">💬</span>
+            <span><strong>WhatsApp</strong><br />8854-4807 · 8938-5342</span>
+          </a>
+          <a class="channel channel--ig" href="https://www.instagram.com/mitribu2/" target="_blank" rel="noopener">
+            <span class="channel__icon">📷</span>
+            <span><strong>Instagram</strong><br />@mitribu2</span>
+          </a>
+          <a class="channel channel--map" href="https://maps.google.com/?q=San+José+Costa+Rica" target="_blank" rel="noopener">
+            <span class="channel__icon">📍</span>
+            <span><strong>Ubicación</strong><br />Costa Rica <em>(colocá tu dirección)</em></span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Formulario: arma el mensaje y abre WhatsApp -->
+      <form class="contact__form reveal" id="orderForm">
+        <h3>Armá tu pedido</h3>
+        <label>Tu nombre
+          <input type="text" name="nombre" placeholder="Ej: Steven" required />
+        </label>
+        <label>¿Qué querés pedir?
+          <select name="producto" required>
+            <option value="" disabled selected>Elegí una categoría…</option>
+            <option>Batido en Agua</option>
+            <option>Batido Funcional</option>
+            <option>Batido con Yogurt-Helado</option>
+            <option>Milkshake</option>
+            <option>Choco Shake</option>
+            <option>Ensalada de Frutas</option>
+            <option>Jugo de Naranja</option>
+            <option>Promo (banano-papaya-leche)</option>
+            <option>Otro / consulta</option>
+          </select>
+        </label>
+        <label>Tamaño
+          <select name="tamano">
+            <option value="" disabled selected>Elegí tamaño…</option>
+            <option>Grande</option>
+            <option>Mediano</option>
+            <option>Pequeño (jugo)</option>
+            <option>No aplica</option>
+          </select>
+        </label>
+        <label>Sabor y notas
+          <textarea name="notas" rows="3" placeholder="Ej: Mango-fresa-piña · sin azúcar · para llevar…"></textarea>
+        </label>
+        <button type="submit" class="btn btn--primary btn--lg btn--block">Enviar por WhatsApp 💬</button>
+        <p class="contact__form-note">Te abrimos WhatsApp con tu pedido listo para enviar.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#inicio" class="nav__logo nav__logo--light">
+          <img src="mitribulogo.jpg" alt="Tribu" class="nav__logo-img" />
+        </a>
+        <p>Porque somos <strong>familia, unión, pasión y trabajo duro</strong>. Batidos naturales hechos en Costa Rica. 🌿</p>
+      </div>
+
+      <div class="footer__col">
+        <h4>Explorá</h4>
+        <a href="#menu">Batidos</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#vibra">La Vibra</a>
+        <a href="#galeria">Galería</a>
+      </div>
+
+      <div class="footer__col">
+        <h4>Contacto</h4>
+        <a href="https://wa.me/50688544807" target="_blank" rel="noopener">WhatsApp 8854-4807</a>
+        <a href="https://www.instagram.com/mitribu2/" target="_blank" rel="noopener">Instagram @mitribu2</a>
+        <a href="https://maps.google.com/?q=Costa+Rica" target="_blank" rel="noopener">Ubicación</a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© <span id="year"></span> Mi Tribu · Costa Rica. Todos los derechos reservados.</p>
+      <p class="footer__credit">Hecho con 💚 y buena vibra.</p>
+    </div>
+  </footer>
+
+  <!-- Botón flotante WhatsApp -->
+  <a class="wa-float" href="https://wa.me/50688544807?text=¡Hola%20Tribu!%20🌿" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">💬</a>
+
+  <script src="script.js"></script>
+
+  <!-- Login del panel de administración (Netlify Identity): redirige a /admin tras aceptar la invitación -->
+  <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+  <script>
+    if (window.netlifyIdentity) {
+      window.netlifyIdentity.on("init", (user) => {
+        if (!user) {
+          window.netlifyIdentity.on("login", () => { document.location.href = "/admin/"; });
+        }
+      });
+    }
+  </script>
+</body>
+</html>

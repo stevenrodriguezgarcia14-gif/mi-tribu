@@ -1,0 +1,135 @@
+{
+  "categorias": [
+    {
+      "cat": "Batidos en Agua",
+      "color": "#7cae34",
+      "sizes": [
+        { "l": "Grande", "p": "₡1.700" },
+        { "l": "Mediano", "p": "₡1.600" }
+      ],
+      "items": [
+        { "n": "Sandía · Fresa · Limón · Hierbabuena" },
+        { "n": "Naranja · Fresa · Maracuyá" },
+        { "n": "Mango · Fresa · Piña" },
+        { "n": "Banano · Papaya · Naranja" },
+        { "n": "Limón · Naranja · Piña" },
+        { "n": "Limonada · Hierbabuena" },
+        { "n": "Manzana · Banano · Naranja" },
+        { "n": "Piña · Albahaca" },
+        { "n": "Banano · Fresa" },
+        { "n": "Fresa · Guanábana" },
+        { "n": "Fresa · Hierbabuena" },
+        { "n": "Mango · Banano · Papaya" },
+        { "n": "Mora · Fresa · Naranja" },
+        { "n": "Piña · Naranja · Papaya" }
+      ]
+    },
+    {
+      "cat": "Batidos Funcionales",
+      "color": "#f4a81f",
+      "sizes": [
+        { "l": "Grande", "p": "₡2.300" },
+        { "l": "Mediano", "p": "₡1.700" }
+      ],
+      "items": [
+        { "n": "Proteínico", "d": "Naranja, banano y proteína de soya" },
+        { "n": "Pura Energía", "d": "Espinaca, remolacha, piña y banano" },
+        { "n": "Control de Peso", "d": "Piña, apio, pepino y perejil" },
+        { "n": "Control de Ansiedad", "d": "Kale, piña y naranja" },
+        { "n": "Menos Colesterol", "d": "Apio, piña, zanahoria y jengibre" },
+        { "n": "Limonada Especial", "d": "Bomba de vitamina C" },
+        { "n": "Cardio Frutas", "d": "Banano, piña, mango y aguacate" }
+      ]
+    },
+    {
+      "cat": "Batidos con Yogurt-Helado",
+      "color": "#e93b7a",
+      "sizes": [
+        { "l": "Grande", "p": "₡3.400" },
+        { "l": "Mediano", "p": "₡3.100" }
+      ],
+      "items": [
+        { "n": "Tentación Morada", "d": "Mora, blueberry, fresa, arándanos y leche" },
+        { "n": "Deleite Naranja", "d": "Naranja, mango, melón y leche" },
+        { "n": "Manjar Rosado", "d": "Fresa, piña, blueberry y leche" },
+        { "n": "Explosión Roja", "d": "Fresa, banano, arándano y leche" },
+        {
+          "n": "Kiwi Mix",
+          "d": "Kiwi, uvas, sandía y agua",
+          "sizes": [
+            { "l": "Grande", "p": "₡2.000" },
+            { "l": "Mediano", "p": "₡1.700" }
+          ]
+        }
+      ]
+    },
+    {
+      "cat": "Milkshakes",
+      "color": "#f47b20",
+      "sizes": [
+        { "l": "Helado-yogurt Grande", "p": "₡3.400" },
+        { "l": "Helado-yogurt Mediano", "p": "₡3.100" },
+        { "l": "Solo leche Grande", "p": "₡2.600" },
+        { "l": "Solo leche Mediano", "p": "₡2.100" }
+      ],
+      "items": [
+        { "n": "Oreo" },
+        { "n": "Churchill" },
+        { "n": "Chocomenta" },
+        { "n": "Mantequilla de Maní", "d": "Banano y leche" },
+        { "n": "Sandía · Banano · Crema de Coco" },
+        { "n": "Mango · Banano · Papaya" },
+        { "n": "Fresa · Guanábana" },
+        { "n": "Sandía · Maracuyá" },
+        { "n": "Piña · Crema de Coco" }
+      ]
+    },
+    {
+      "cat": "Choco Shakes",
+      "color": "#7a4a2b",
+      "sizes": [
+        { "l": "Helado-yogurt Grande", "p": "₡3.400" },
+        { "l": "Helado-yogurt Mediano", "p": "₡3.100" },
+        { "l": "Solo leche Grande", "p": "₡2.600" },
+        { "l": "Solo leche Mediano", "p": "₡2.100" }
+      ],
+      "items": [
+        { "n": "Chocolate · Café" },
+        { "n": "Chocolate · Banano" }
+      ]
+    },
+    {
+      "cat": "Ensalada de Frutas",
+      "color": "#fbc312",
+      "items": [
+        { "n": "Solo", "p": "₡1.700" },
+        { "n": "Solo con Granola", "p": "₡2.100" },
+        { "n": "Solo con Yogurt", "p": "₡2.100" },
+        { "n": "Con Yogurt y Granola", "p": "₡2.600" },
+        { "n": "Extras", "p": "₡500" }
+      ]
+    },
+    {
+      "cat": "Jugo de Naranja",
+      "color": "#e6322a",
+      "items": [
+        {
+          "n": "Jugo de Naranja",
+          "d": "100% natural, recién exprimido",
+          "sizes": [
+            { "l": "Pequeño", "p": "₡950" },
+            { "l": "Mediano", "p": "₡1.700" },
+            { "l": "Grande", "p": "₡2.400" }
+          ]
+        }
+      ]
+    },
+    {
+      "cat": "Promo",
+      "color": "#ef4d6b",
+      "items": [
+        { "n": "Banano · Papaya · Leche", "d": "La promo del día", "p": "₡1.200" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores / herramientas
+.vscode/
+.idea/
+.claude/
+
+# Logs / temporales
+*.log
+node_modules/
